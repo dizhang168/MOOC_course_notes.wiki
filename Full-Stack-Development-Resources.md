@@ -7,3 +7,4 @@
 - Best Practices for Node [link](https://github.com/goldbergyoni/nodebestpractices)
 ## APIs
 - API Guide [link](https://www.moesif.com/blog/api-guide/)
+- HTTP Methods [link](https://assertible.com/blog/7-http-methods-every-web-developer-should-know-and-how-to-test-them)
